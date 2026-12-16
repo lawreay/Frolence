@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Frolence Yvone Phuka is a Malawian journalist and communication professional with experience in digital content, TV reporting and media production on climate change, food security and farming.">
 <meta name="author" content="Frolence Yvone Phuka">
+<link rel="canonical" href="https://lawreay.github.io/Frolence/">
 <meta name="robots" content="index, follow">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="profile">
@@ -146,6 +147,8 @@ main:focus{outline:none}
   .card,.stat,.pill{box-shadow:none!important;border:1px solid #ddd}
   .tl li,.card{break-inside:avoid}
 }
+.header-cv{white-space:nowrap;margin-left:12px;padding:9px 13px;font-size:.88rem}
+@media(max-width:720px){.header-cv{margin-left:8px;padding:8px 10px;font-size:.8rem}}
 </style>
 </head>
 <body>
@@ -175,6 +178,7 @@ main:focus{outline:none}
 <nav aria-label="Main"><ul id="navlist">
 <li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
 </ul></nav>
+<a class="btn s header-cv" href="Frolence-Phuka-CV.pdf" download="Frolence-Phuka-CV.pdf">Download CV</a>
 <div class="ctl">
 <button class="ib" id="theme" type="button" aria-label="Switch to dark mode"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg></button>
 <button class="ib menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlist"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
@@ -188,7 +192,7 @@ main:focus{outline:none}
 <p class="lead">I’m Frolence Phuka, a journalist and communication professional working across digital content, television reporting and development communication.</p>
 <div class="btns">
 <a class="btn p" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Contact me</a>
-<a class="btn s" href="#experience"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Explore experience</a>
+<a class="btn s" href="Frolence-Phuka-CV.pdf" download="Frolence-Phuka-CV.pdf"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Download CV (PDF)</a>
 </div>
 </div>
 <img class="hero-photo" src="Frolence Phuka.jpg" alt="Professional portrait of Frolence Yvone Phuka" width="500" height="750" fetchpriority="high">
@@ -291,7 +295,7 @@ main:focus{outline:none}
 </div>
 <div class="contact-actions">
 <button class="btn s" id="copy-email" type="button"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy email</span></button>
-<button class="btn s" id="print-cv" type="button"><svg class="ico" aria-hidden="true"><use href="#i-print"/></svg><span>Save CV as PDF</span></button>
+<a class="btn s" href="Frolence-Phuka-CV.pdf" download="Frolence-Phuka-CV.pdf"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg><span>Download CV (PDF)</span></a>
 </div>
 <span id="copy-status" class="sr" aria-live="polite"></span>
 </div></section>
@@ -314,7 +318,7 @@ sync()})();
 </script>
 <script>
 (function(){
-var cp=document.getElementById('copy-email'),st=document.getElementById('copy-status'),prBtn=document.getElementById('print-cv');
+var cp=document.getElementById('copy-email'),st=document.getElementById('copy-status');
 if(cp){cp.addEventListener('click',function(){
   var email='frolenceyvonephuka@gmail.com';
   function done(){
@@ -332,7 +336,6 @@ if(cp){cp.addEventListener('click',function(){
   }
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done).catch(fallback)}else{fallback()}
 })}
-if(prBtn){prBtn.addEventListener('click',function(){window.print()})}
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,io=window.IntersectionObserver;
 var pr=document.querySelector('.prog'),tk=false;
 function prog(){tk=false;var h=document.documentElement,mx=h.scrollHeight-h.clientHeight;pr.style.transform='scaleX('+(mx>0?h.scrollTop/mx:0)+')'}
