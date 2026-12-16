@@ -127,8 +127,9 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--blue);outline-offset:
 .cloud.b{animation-duration:19s}
 .halo{transform-box:fill-box;transform-origin:center;animation:glow 5s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}html{scroll-behavior:auto}}
+.hero h1{font-size:clamp(42px,6vw,72px);max-width:12ch;margin:0}.hero p.lead{font-size:clamp(19px,2.2vw,24px);max-width:30em;margin:20px 0 0;line-height:1.4}
 .hero .btns{justify-content:flex-start}
-@media(max-width:720px){.hero .btns{justify-content:center}}
+@media(max-width:720px){.hero h1{margin:0 auto}.hero p.lead{margin:18px auto 0}.hero .btns{justify-content:center}}
 </style>
 </head>
 <body>
@@ -162,7 +163,7 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--blue);outline-offset:
 </div></div><div class="prog" aria-hidden="true"></div></header>
 
 <main id="top">
-<div class="wrap hero" id="top">
+<div class="wrap hero">
 <div class="hero-copy">
 <p class="eyebrow">Communication and Media Professional · Malawi</p>
 <h1>Stories that connect people to what matters.</h1>
