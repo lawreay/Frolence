@@ -12,9 +12,9 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Frolence Yvone Phuka | Communication and Media Professional">
 <meta property="og:description" content="Frolence Yvone Phuka is a Malawian communication and media professional specialising in journalism, digital content and development communication.">
-<meta property="og:image" content="https://lawreay.github.io/Frolence/Frolence Phuka.jpg">
+<meta property="og:image" content="https://lawreay.github.io/Frolence/Frolence%20Phuka.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="Frolence Phuka.jpg">
+<link rel="icon" href="Frolence%20Phuka.jpg">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Frolence Yvone Phuka","jobTitle":"Communication and Media Professional","description":"Malawian journalist and communication professional specialising in digital content, TV reporting, media production and development communication.","nationality":"Malawian","address":{"@type":"PostalAddress","addressCountry":"MW"},"email":"mailto:frolenceyvonephuka@gmail.com","telephone":"+265992303133","knowsLanguage":["English","Chichewa","Chitumbuka"],"knowsAbout":["Journalism","Digital content","Social media strategy","Media production","Climate change communication","Food security communication"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Share World University"},{"@type":"EducationalOrganization","name":"Malawi Institute of Journalism"}]}
@@ -51,13 +51,26 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;backgroun
   .js .nav ul li:last-child a{border-bottom:0}
 }
 .ico{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.hero{padding:76px 0 68px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:54px;align-items:center;text-align:left}
-.hero-copy{max-width:650px}
-.eyebrow{color:var(--green);font-weight:600;font-size:17px;margin:0 0 14px}
-.hero h1{font-size:clamp(42px,6vw,72px);font-weight:700;max-width:12ch;margin:0}
-.hero p.lead{font-size:clamp(19px,2.2vw,24px);color:var(--muted);max-width:30em;margin:20px 0 0;line-height:1.4;text-wrap:pretty}
-.hero-photo{width:100%;max-width:390px;height:auto;aspect-ratio:4/5;justify-self:end;object-fit:cover;object-position:center 22%;border-radius:28px;background:var(--bg2);box-shadow:0 22px 55px rgba(0,0,0,.13)}
-.btns{display:flex;gap:14px;justify-content:flex-start;flex-wrap:wrap;margin-top:28px}
+
+/* Hero */
+.hero-bg{background:radial-gradient(560px 340px at 12% 28%,rgba(0,113,227,.10),transparent 70%),radial-gradient(520px 360px at 92% 55%,rgba(52,199,89,.16),transparent 70%)}
+.hero{padding:76px 0 72px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:60px;align-items:center;text-align:left}
+.hero-copy{max-width:640px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:600;font-size:16px;margin:0 0 18px}
+.eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--green)}
+.hero h1{font-size:clamp(40px,6.2vw,70px);font-weight:700;max-width:13ch;margin:0}
+.hero p.lead{font-size:clamp(18px,2vw,22px);color:var(--muted);max-width:28em;margin:20px 0 0;line-height:1.45;text-wrap:pretty}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.chips li{padding:7px 14px;border-radius:980px;background:var(--bg2);border:1px solid var(--line);font-size:14px}
+.btns{display:flex;gap:14px;justify-content:flex-start;flex-wrap:wrap;margin-top:30px}
+.photo{position:relative;justify-self:end;width:100%;max-width:390px}
+.photo::before{content:"";position:absolute;inset:20px -18px -18px 20px;border-radius:34px;background:linear-gradient(145deg,rgba(0,113,227,.22),rgba(52,199,89,.28))}
+.hero-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 22%;border-radius:30px;background:var(--bg2);box-shadow:0 22px 55px rgba(0,0,0,.14)}
+.badge{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:16px;background:var(--nav);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.12);font-size:14px;font-weight:600;line-height:1.25}
+.badge small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.badge .ico{width:22px;height:22px;color:var(--green)}
+.b1{left:-24px;bottom:36px}
+.b2{right:-16px;top:32px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:980px;font-size:17px;font-weight:500;font-family:inherit;cursor:pointer;border:0;background:none;transition:transform .2s ease,opacity .2s ease}
 .btn.p{background:var(--blue);color:#fff}
 .btn.s{border:1px solid var(--blue);color:var(--blue)}
@@ -66,13 +79,16 @@ header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;backgroun
 .btn .ico{width:18px;height:18px}
 .btn,.ib{-webkit-tap-highlight-color:transparent}
 @media(max-width:720px){
-  .hero{grid-template-columns:1fr;gap:30px;padding:54px 0 48px;text-align:center}
+  .hero{grid-template-columns:1fr;gap:44px;padding:48px 0 56px;text-align:center}
   .hero-copy{margin:0 auto}
   .hero h1{margin:0 auto}
   .hero p.lead{margin:18px auto 0}
-  .hero .btns{justify-content:center}
-  .hero-photo{justify-self:center;max-width:290px}
+  .eyebrow::before{display:none}
+  .chips,.hero .btns{justify-content:center}
+  .photo{justify-self:center;max-width:290px}
+  .b1{left:-10px}.b2{right:-10px}
 }
+
 section{padding:80px 0}
 .alt{background:var(--bg2)}
 .sec-h{font-size:clamp(32px,5vw,48px);font-weight:700;margin-bottom:12px}
@@ -83,7 +99,8 @@ section{padding:80px 0}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:38px auto 0;max-width:620px}
 .stat{background:var(--card);border-radius:20px;padding:26px 20px;text-align:center}
 .stat b{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1.05;color:var(--text);font-variant-numeric:tabular-nums}
-.stat span{color:var(--muted);font-size:15px}
+.stat b span{color:inherit;font-size:inherit}
+.stat>span{color:var(--muted);font-size:15px}
 @media(max-width:520px){.stats{grid-template-columns:1fr}.stat{padding:22px}}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 @media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}}
@@ -139,10 +156,12 @@ main:focus{outline:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}html{scroll-behavior:auto}}
 @media print{
   :root{--bg:#fff;--bg2:#fff;--card:#fff;--text:#1d1d1f;--muted:#444;--line:#ccc}
-  body::before,header.nav,.btns,.contact-actions,.skip,footer a{display:none!important}
+  body::before,header.nav,.btns,.contact-actions,.skip,footer a,.badge{display:none!important}
+  .hero-bg{background:none}
   .rv{opacity:1!important;animation:none!important}
   .hero{padding:20px 0 24px;gap:28px;grid-template-columns:1.2fr .6fr}
-  .hero-photo{max-width:180px;box-shadow:none}
+  .photo::before{display:none}
+  .hero-photo{box-shadow:none}
   section{padding:22px 0;background:#fff!important}
   .card,.stat,.pill{box-shadow:none!important;border:1px solid #ddd}
   .tl li,.card{break-inside:avoid}
@@ -169,7 +188,7 @@ main:focus{outline:none}
 <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
 <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
-<symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 </svg>
 
 <a class="skip" href="#top">Skip to content</a>
@@ -185,25 +204,32 @@ main:focus{outline:none}
 </div></div><div class="prog" aria-hidden="true"></div></header>
 
 <main id="top" tabindex="-1">
-<div class="wrap hero">
+<div class="hero-bg"><div class="wrap hero">
 <div class="hero-copy">
-<p class="eyebrow">Communication and Media Professional · Malawi</p>
-<h1>Stories that connect people to what matters.</h1>
-<p class="lead">I’m Frolence Phuka, a journalist and communication professional working across digital content, television reporting and development communication.</p>
+<p class="eyebrow">Frolence Yvone Phuka</p>
+<h1>Telling the stories of food, farming and climate.</h1>
+<p class="lead">Journalist and digital content creator with a background in television reporting and media production.</p>
+<ul class="chips" aria-label="Focus areas">
+<li>Journalism</li><li>Digital content</li><li>Social media</li><li>Scriptwriting</li>
+</ul>
 <div class="btns">
 <a class="btn p" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Contact me</a>
 <a class="btn s" href="Frolence-Phuka-CV.pdf" download="Frolence-Phuka-CV.pdf"><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Download CV (PDF)</a>
 </div>
 </div>
-<img class="hero-photo" src="Frolence Phuka.jpg" alt="Professional portrait of Frolence Yvone Phuka" width="500" height="750" fetchpriority="high">
+<div class="photo">
+<img class="hero-photo" src="Frolence%20Phuka.jpg" alt="Professional portrait of Frolence Yvone Phuka" width="500" height="625" fetchpriority="high">
+<div class="badge b2"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span>4+ years<small>in the media industry</small></span></div>
+<div class="badge b1"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Malawi<small>Based in</small></span></div>
 </div>
+</div></div>
 
 <section id="about" class="alt"><div class="wrap">
 <div class="about">
 <div>
 <h2 class="sec-h">Hello, I’m Frolence.</h2>
 <p>I’m a Malawian communication professional with more than four years in the media industry and two years in communication and administration.</p>
-<p>My work covers television reporting, scriptwriting, programme production and digital content. At AGCOM I created multimedia content on climate change, food security and farming, and built the social media strategies behind it.</p>
+<p>At AGCOM I created multimedia content on climate change, food security and farming, and built the social media strategies behind it.</p>
 </div></div>
 <div class="stats">
 <div class="stat"><b aria-label="30%"><span aria-hidden="true">30%</span></b><span>increase in website traffic contributed to at AGCOM</span></div>
